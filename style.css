@@ -1,0 +1,95 @@
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  transition: background 0.5s, color 0.5s;
+  background: #2c2c2e;
+}
+
+.clock-container {
+  background: transparent;
+  padding: 40px 60px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  transition: background 0.5s, color 0.5s;
+  border: 2px solid #0febef;
+}
+
+.clock {
+  font-size: 70px;
+  font-weight: bold;
+  color: #0febef;
+  letter-spacing: 3px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.date {
+  font-size: 28px;
+  margin-top: 12px;
+  color: #71cadc;
+  animation: slideIn 1s ease-in-out;
+}
+
+button {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 12px 24px;
+  border: 1px solid #0febef;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  background: transparent;
+  color: #0febef;
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+button:hover {
+  background: #0febef;
+  color: #101111;
+  border: 1px solid #101111;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+body.dark {
+  background: #f4f6f9;
+}
+
+body.dark .clock-container {
+  background: #fff;
+  border: 2px solid #333;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+body.dark .clock {
+  color: #333;
+}
+
+body.dark .date {
+  color: #555;
+}
+
+body.dark button {
+  border: 1px solid #333;
+  color: #333;
+}
+
+body.dark button:hover {
+  background: #333;
+  color: #fff;
+}
